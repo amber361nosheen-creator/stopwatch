@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main {
+        background-color: rgb(151, 226, 22);
+        text-align: center;
+        width: 30%;
+        border: 5px double rgb(255, 0, 0);
+        margin: auto;
+        border-radius: 10px;
+        margin-top: 30px;
+    }
+
+    h2 {
+        margin-left: 10px;
+        display: inline-block;
+    }
+
+    button {
+        background-color: chartreuse;
+        color: black;
+        width: 70px;
+        border: 3px double green;
+        border-radius: 5px;
+    }
+
+    button:hover {
+        background-color: rgb(255, 0, 38);
+        color: black;
+
+    }
+</style>
+
+<body>
+    <div class="main">
+        <div class="hd1">
+            <h1>stopwatch</h1>
+            <h2 id="min">00</h2>
+            <h2 id="sec">00</h2>
+            <h2 id="msec">00</h2>
+        </div>
+        <div>
+            <button onclick="start()">start</button>
+            <button onclick="stop()">stop</button>
+            <button onclick="reset()">reset</button>
+            <br><br>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
